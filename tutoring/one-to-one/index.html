@@ -1,0 +1,761 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAT Path Academy — One-to-One Personal SAT Math Tutoring</title><meta name="description" content="Experience individual attention, structured lessons and personalized SAT Math preparation designed around your learning needs and goals."><link rel="canonical" href="https://YOUR-DOMAIN.com/tutoring/one-to-one/"><meta property="og:type" content="website"><meta property="og:title" content="SAT Path Academy — One-to-One Personal SAT Math Tutoring"><meta property="og:description" content="Experience individual attention, structured lessons and personalized SAT Math preparation designed around your learning needs and goals."><meta property="og:url" content="https://YOUR-DOMAIN.com/tutoring/one-to-one/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#11223A">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="stylesheet" href="../../assets/css/styles.css"><link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml"></head>
+<body class="bg-pure-white text-charcoal font-body antialiased selection:bg-accent-orange selection:text-deep-navy">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY HEADER & NAVIGATION (Exact Parity) -->
+    <header class="sticky top-0 z-50 bg-deep-navy border-b border-navy-muted">
+      <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x h-20 flex items-center justify-between gap-lg">
+        <!-- Official SAT Path Academy Logo (Unmodified) -->
+        <a href="../../" class="flex-shrink-0 py-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange rounded-sm" aria-label="SAT Path Academy Home">
+          <img src="../../assets/images/logo-e4ea546c.svg" alt="SAT Path Academy" class="h-10 md:h-11 w-auto">
+        </a>
+
+        <!-- Desktop Primary Navigation (Strictly 6 Links) -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-xl">
+          <a href="../../" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+          <a href="../../tutoring/" class="font-label text-label-md text-pure-white border-b-2 border-accent-orange pb-xs transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Tutoring</span>
+          </a>
+          <a href="../../digital-store/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Digital Store</span>
+          </a>
+          <a href="../../practice/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Practice</span>
+          </a>
+          <a href="../../about/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">About Us</span>
+          </a>
+          <a href="../../blog/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Blog</span>
+          </a>
+        </nav>
+
+        <!-- Right Utility & Primary CTA -->
+        <div class="flex items-center gap-md">
+          <a href="../../digital-store/" aria-label="Digital Store" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-navy-muted text-pure-white hover:bg-navy-muted transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          </a>
+
+          <a href="../../tutoring/#book-demo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-md px-lg py-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange">
+            <span data-design-text-token="label-md">Book a Free Demo</span>
+          </a>
+
+          <!-- Mobile Drawer Trigger -->
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-navy-muted text-pure-white hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-charcoal border-t border-navy-muted px-md py-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-md">
+          <a href="../../" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Home</a>
+          <a href="../../tutoring/" class="font-label text-label-lg text-pure-white py-xs border-l-2 border-accent-orange pl-md">Tutoring</a>
+          <a href="../../digital-store/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Digital Store</a>
+          <a href="../../practice/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Practice</a>
+          <a href="../../about/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">About Us</a>
+          <a href="../../blog/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Blog</a>
+          <div class="pt-sm">
+            <a href="../../tutoring/#book-demo" class="w-full inline-flex items-center justify-center rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-lg py-md transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Book a Free Demo</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 01: HERO -->
+      <section class="relative bg-deep-navy overflow-hidden">
+        <!-- Subtle architectural coordinate grid backdrop -->
+        <div class="absolute inset-0 pointer-events-none opacity-15" aria-hidden="true">
+          <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="one-to-one-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+                <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#B2C7EE" stroke-width="0.6"></path>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#one-to-one-grid)"></rect>
+          </svg>
+        </div>
+
+        <div class="relative max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x py-2xl lg:py-section-y">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <!-- Left Editorial Copy -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-lg">
+              <div class="flex flex-wrap items-center gap-sm">
+                <a href="../../tutoring/" class="font-label text-label-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Tutoring</a>
+                <span class="font-label text-label-sm text-navy-light-text" aria-hidden="true">/</span>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-sm rounded-full bg-navy-muted border border-charcoal-muted text-pure-white px-md py-xs font-label text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-accent-orange" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">One-to-One Personal Tutoring</span>
+                </span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-pure-white text-balance">
+                Personalized SAT Math Tutoring. <span class="text-accent-orange">Focused Entirely on You.</span>
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-navy-light-text text-pretty max-w-prose">
+                Experience individual attention, structured lessons and personalized SAT Math preparation designed around your learning needs and goals.
+              </p>
+
+              <!-- Primary & Secondary Hero CTAs -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md w-full sm:w-auto pt-xs">
+                <a href="../../tutoring/#book-demo" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-xl py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange">
+                  <span data-design-text-token="label-lg">Book a Free Demo</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#teaching-approach" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full border border-navy-light-text text-pure-white hover:bg-navy-muted font-label text-label-lg px-xl py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white">
+                  <span data-design-text-token="label-lg">Explore Our Teaching Approach</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Editorial Photography -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-xl overflow-hidden border border-navy-muted bg-charcoal">
+                <img src="../../assets/images/d9b8e475dc.webp" alt="Private one-to-one online SAT Mathematics tutoring session" class="w-full aspect-[4/3] object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: WHY ONE-TO-ONE TUTORING? -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Why One-to-One Tutoring?</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Your Learning Journey. Your Pace. Your Progress.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+            <!-- Feature 1 -->
+            <div class="bg-soft-ivory rounded-lg border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                <span class="material-symbols-outlined text-title-md text-accent-orange" aria-hidden="true">person</span>
+              </div>
+              <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Individual Attention</h3>
+              <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                Every minute of the session is dedicated to your questions, problem-solving habits, and conceptual clarity.
+              </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-soft-ivory rounded-lg border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                <span class="material-symbols-outlined text-title-md text-accent-orange" aria-hidden="true">route</span>
+              </div>
+              <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Personalized Learning Plan</h3>
+              <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                Topic sequencing and difficulty progression tailored around your current baseline and upcoming SAT timeline.
+              </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-soft-ivory rounded-lg border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                <span class="material-symbols-outlined text-title-md text-accent-orange" aria-hidden="true">lightbulb</span>
+              </div>
+              <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Concept-Based Teaching</h3>
+              <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                Understand why mathematical rules work rather than memorizing fragile tricks, so unfamiliar questions stay clear.
+              </p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="bg-soft-ivory rounded-lg border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                <span class="material-symbols-outlined text-title-md text-accent-orange" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Targeted Practice and Feedback</h3>
+              <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                Focused problem sets and direct, constructive review after every session to turn weak areas into strengths.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03: HOW OUR PERSONAL TUTORING WORKS (TIMELINE) -->
+      <section id="teaching-approach" class="bg-soft-ivory py-2xl lg:py-section-y border-y border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">How Our Personal Tutoring Works</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              A Clear and Structured Learning Journey.
+            </h2>
+          </div>
+
+          <!-- Horizontal timeline on desktop (lg:grid-cols-5), vertical timeline on mobile -->
+          <div class="relative">
+            <!-- Desktop horizontal connector line -->
+            <div class="hidden lg:block absolute top-6 left-10 right-10 h-px bg-navy-border" aria-hidden="true"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-lg items-stretch">
+              <!-- Step 1 -->
+              <div class="relative flex lg:flex-col gap-md">
+                <div class="relative z-10 w-12 h-12 rounded-full bg-deep-navy text-pure-white flex items-center justify-center flex-shrink-0 font-mono text-math-mono">
+                  01
+                </div>
+                <div class="bg-pure-white rounded-lg border border-light-outline-variant p-lg flex-1 flex flex-col gap-xs">
+                  <span class="font-mono text-math-mono text-charcoal-muted">Step 1</span>
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Understand Your Current Level</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Establish an accurate picture of your comfort across all SAT Math topics.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="relative flex lg:flex-col gap-md">
+                <div class="relative z-10 w-12 h-12 rounded-full bg-deep-navy text-pure-white flex items-center justify-center flex-shrink-0 font-mono text-math-mono">
+                  02
+                </div>
+                <div class="bg-pure-white rounded-lg border border-light-outline-variant p-lg flex-1 flex flex-col gap-xs">
+                  <span class="font-mono text-math-mono text-charcoal-muted">Step 2</span>
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Identify Learning Gaps</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Pinpoint specific conceptual misunderstandings, pacing bottlenecks, and recurring errors.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="relative flex lg:flex-col gap-md">
+                <div class="relative z-10 w-12 h-12 rounded-full bg-deep-navy text-pure-white flex items-center justify-center flex-shrink-0 font-mono text-math-mono">
+                  03
+                </div>
+                <div class="bg-pure-white rounded-lg border border-light-outline-variant p-lg flex-1 flex flex-col gap-xs">
+                  <span class="font-mono text-math-mono text-charcoal-muted">Step 3</span>
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Follow a Personalized Learning Plan</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Move through a structured, week-by-week sequence built around your priorities.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="relative flex lg:flex-col gap-md">
+                <div class="relative z-10 w-12 h-12 rounded-full bg-deep-navy text-pure-white flex items-center justify-center flex-shrink-0 font-mono text-math-mono">
+                  04
+                </div>
+                <div class="bg-pure-white rounded-lg border border-light-outline-variant p-lg flex-1 flex flex-col gap-xs">
+                  <span class="font-mono text-math-mono text-charcoal-muted">Step 4</span>
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Practice SAT-Style Questions</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Apply concepts to authentic Digital SAT® multiple-choice and Student-Produced Response items.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 5 -->
+              <div class="relative flex lg:flex-col gap-md">
+                <div class="relative z-10 w-12 h-12 rounded-full bg-accent-orange text-deep-navy flex items-center justify-center flex-shrink-0 font-mono text-math-mono">
+                  05
+                </div>
+                <div class="bg-pure-white rounded-lg border border-light-outline-variant p-lg flex-1 flex flex-col gap-xs">
+                  <span class="font-mono text-math-mono text-charcoal-muted">Step 5</span>
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Review Progress and Improve</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Refine accuracy, speed, and test-day composure through regular performance review.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04: SAT MATH LEARNING AREAS -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">SAT Math Learning Areas</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Build Confidence Across Every SAT Math Domain.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+            <!-- Domain 1: Algebra -->
+            <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-grey rounded-lg border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4 20L20 4" stroke="#C69F59" stroke-linecap="round"></path>
+                    <path d="M3 12h18M12 3v18" stroke="currentColor" stroke-opacity="0.35" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Algebra</h3>
+                <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                  Linear equations, systems of equations, linear functions, and algebraic inequalities.
+                </p>
+              </div>
+              <div class="pt-sm border-t border-light-outline-variant">
+                <a href="../../practice/algebra/" class="inline-flex items-center gap-xs font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Explore Practice</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Domain 2: Advanced Math -->
+            <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-grey rounded-lg border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4 6c4 14 12 14 16 0" stroke="#C69F59" stroke-linecap="round"></path>
+                    <path d="M3 18h18" stroke="currentColor" stroke-opacity="0.35" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Advanced Math</h3>
+                <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                  Quadratics, polynomials, rational and radical expressions, and nonlinear functions.
+                </p>
+              </div>
+              <div class="pt-sm border-t border-light-outline-variant">
+                <a href="../../practice/" class="inline-flex items-center gap-xs font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Explore Practice</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Domain 3: Problem Solving & Data Analysis -->
+            <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-grey rounded-lg border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4 20V14M10 20V9M16 20V5M20 20H3" stroke="currentColor" stroke-linecap="round"></path>
+                    <circle cx="16" cy="5" r="2" fill="#C69F59" stroke="none"></circle>
+                  </svg>
+                </div>
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Problem Solving &amp; Data Analysis</h3>
+                <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                  Ratios, percentages, scatterplots, probability, and statistical data interpretation.
+                </p>
+              </div>
+              <div class="pt-sm border-t border-light-outline-variant">
+                <a href="../../practice/" class="inline-flex items-center gap-xs font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Explore Practice</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Domain 4: Geometry & Trigonometry -->
+            <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-grey rounded-lg border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="w-12 h-12 rounded-md bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M5 19L19 19L5 5Z" stroke="currentColor" stroke-linejoin="round"></path>
+                    <path d="M12 19a7 7 0 0 0-7-7" stroke="#C69F59" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Geometry &amp; Trigonometry</h3>
+                <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                  Angles, triangles, circle equations and theorems, volume, and right-triangle trigonometry.
+                </p>
+              </div>
+              <div class="pt-sm border-t border-light-outline-variant">
+                <a href="../../practice/" class="inline-flex items-center gap-xs font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Explore Practice</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: LIVE ONLINE LEARNING EXPERIENCE -->
+      <section class="bg-light-grey py-2xl lg:py-section-y border-y border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <!-- Left Visual -->
+            <div class="lg:col-span-6">
+              <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-pure-white">
+                <img src="../../assets/images/3f3ca05fee.webp" alt="Interactive online SAT Mathematics whiteboard and study workspace" class="w-full aspect-[4/3] object-cover">
+              </div>
+            </div>
+
+            <!-- Right Highlights -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-lg">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Live Online Learning Experience</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Personalized Learning, Wherever You Are.
+              </h2>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty max-w-prose" data-design-text-token="body-md">
+                Every online session is structured for clarity and active participation—connecting students internationally with focused, real-time mathematics instruction.
+              </p>
+
+              <ul class="flex flex-col gap-md w-full pt-sm border-t border-light-outline-variant">
+                <li class="flex items-center gap-md text-deep-navy">
+                  <span class="material-symbols-outlined text-accent-orange text-title-md flex-shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Live interactive online classes</span>
+                </li>
+                <li class="flex items-center gap-md text-deep-navy">
+                  <span class="material-symbols-outlined text-accent-orange text-title-md flex-shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Step-by-step problem solving</span>
+                </li>
+                <li class="flex items-center gap-md text-deep-navy">
+                  <span class="material-symbols-outlined text-accent-orange text-title-md flex-shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Doubt clarification</span>
+                </li>
+                <li class="flex items-center gap-md text-deep-navy">
+                  <span class="material-symbols-outlined text-accent-orange text-title-md flex-shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Structured learning resources</span>
+                </li>
+                <li class="flex items-center gap-md text-deep-navy">
+                  <span class="material-symbols-outlined text-accent-orange text-title-md flex-shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Guided question practice</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: MEET YOUR EDUCATOR -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <!-- Educator Portrait -->
+            <div class="lg:col-span-5">
+              <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-soft-ivory">
+                <img src="../../assets/images/bcb6fc263d.webp" alt="Manish Mishra, Founder and SAT Mathematics Educator" class="w-full aspect-[3/4] object-cover object-top">
+              </div>
+            </div>
+
+            <!-- Educator Bio -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-lg">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Meet Your Educator</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Learn Mathematics with Experience and Clarity.
+              </h2>
+
+              <div class="flex flex-col gap-md">
+                <div>
+                  <h3 class="font-headline text-headline-md text-deep-navy" data-design-text-token="headline-md">Manish Mishra</h3>
+                  <p class="font-label text-label-md text-charcoal-muted" data-design-text-token="label-md">Founder &amp; Lead SAT Mathematics Educator</p>
+                </div>
+
+                <p class="font-body text-body-lg text-charcoal text-pretty max-w-prose" data-design-text-token="body-lg">
+                  Mathematics educator with over 9 years of teaching experience, passionate about simplifying mathematical concepts and helping students develop strong problem-solving skills.
+                </p>
+              </div>
+
+              <a href="../../about/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full bg-deep-navy hover:bg-navy-muted text-pure-white font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">About the Academy</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07: DEMO BOOKING CTA -->
+      <section id="book-demo" class="relative bg-deep-navy py-2xl lg:py-section-y overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <div class="lg:col-span-6 flex flex-col items-start gap-lg">
+              <span class="font-label text-label-md text-accent-orange uppercase tracking-wider" data-design-text-token="label-md">Free Demo Session</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance" data-design-text-token="headline-lg">
+                Take the First Step Towards Better SAT Math Preparation.
+              </h2>
+              <p class="font-body text-body-lg text-navy-light-text text-pretty max-w-prose" data-design-text-token="body-lg">
+                Experience our teaching approach and discover how personalized SAT Math tutoring can support your preparation.
+              </p>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="bg-pure-white rounded-xl border border-light-outline-variant p-xl md:p-2xl">
+                <h3 class="font-headline text-headline-md text-deep-navy mb-sm" data-design-text-token="headline-md">Book a Free 1:1 Demo</h3>
+                <p class="font-body text-body-sm text-charcoal-muted mb-lg" data-design-text-token="body-sm">
+                  Share your details below and we will follow up by email to arrange an introductory session.
+                </p>
+
+                <form id="one-to-one-demo-form" class="flex flex-col gap-md">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                    <div class="flex flex-col gap-xs">
+                      <label for="oto-name" class="font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Student or Parent Name</label>
+                      <input id="oto-name" type="text" required placeholder="Full name" class="rounded-md border border-light-outline-variant bg-soft-ivory px-md py-sm font-body text-body-md text-charcoal focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                      <label for="oto-email" class="font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Email Address</label>
+                      <input id="oto-email" type="email" required placeholder="name@example.com" class="rounded-md border border-light-outline-variant bg-soft-ivory px-md py-sm font-body text-body-md text-charcoal focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="oto-goals" class="font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Topics or Goals (Optional)</label>
+                    <input id="oto-goals" type="text" placeholder="e.g. Algebra Module 2 pacing, Geometry fundamentals" class="rounded-md border border-light-outline-variant bg-soft-ivory px-md py-sm font-body text-body-md text-charcoal focus:border-deep-navy focus:ring-1 focus:ring-deep-navy">
+                  </div>
+
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-sm inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book a Free Demo</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+
+                  <p id="oto-demo-confirmation" hidden class="rounded-md bg-accent-orange-tint border border-accent-orange px-md py-sm font-body text-body-sm text-deep-navy" role="status">
+                    Thank you. Your One-to-One demo request has been recorded—we will reach out shortly via email.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08: FREQUENTLY ASKED QUESTIONS -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-sm">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Frequently Asked Questions</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Questions About 1:1 Tutoring
+              </h2>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Everything you need to know about our individual SAT Math sessions, learning plans, and demo bookings.
+              </p>
+            </div>
+
+            <div class="lg:col-span-8 flex flex-col gap-md">
+              <!-- FAQ 1 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="true" aria-controls="oto-faq-1" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">What is one-to-one SAT Math tutoring?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_less</span>
+                </button>
+                <div id="oto-faq-1" class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    One-to-one SAT Math tutoring provides private, live instruction with a dedicated educator focused entirely on one student&#39;s strengths, conceptual gaps, pacing habits, and preparation goals.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="oto-faq-2" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Are the classes conducted online?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="oto-faq-2" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. All sessions take place live online with interactive digital whiteboards and step-by-step problem solving, making it easy for students across international time zones to attend from home.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="oto-faq-3" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Is the learning plan personalized?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="oto-faq-3" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. After assessing your current level and identifying priority gaps, we tailor the topic sequence, pacing, and practice sets specifically around your needs.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="oto-faq-4" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">What topics are covered?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="oto-faq-4" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    We cover all four official Digital SAT® Math domains: Algebra, Advanced Math, Problem-Solving &amp; Data Analysis, and Geometry &amp; Trigonometry.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="oto-faq-5" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">How can I book a demo?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="oto-faq-5" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    You can submit your name and email in the Book a Free Demo section above, and our team will follow up to coordinate an introductory session.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 6 -->
+              <div class="bg-soft-ivory rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="oto-faq-6" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Are study materials provided?</span>
+                  <span class="material-symbols-outlined text-deep-navy flex-shrink-0 faq-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="oto-faq-6" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. Sessions are paired with structured learning resources and guided practice sheets so students can reinforce concepts between classes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SECTION 09: PROFESSIONAL FOOTER (Exact Parity) -->
+    <footer class="bg-charcoal text-pure-white border-t border-navy-muted">
+      <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x py-2xl lg:py-3xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-2xl pb-2xl border-b border-navy-muted">
+          <!-- Column 1: Brand -->
+          <div class="lg:col-span-4 flex flex-col gap-md">
+            <a href="../../" class="inline-block w-fit" aria-label="SAT Path Academy Home">
+              <img src="../../assets/images/logo-e4ea546c.svg" alt="SAT Path Academy" class="h-10 w-auto">
+            </a>
+            <p class="font-body text-body-sm text-navy-light-text max-w-xs text-pretty" data-design-text-token="body-sm">
+              International online SAT Mathematics education offering personalized tutoring and thoughtfully crafted digital study resources.
+            </p>
+          </div>
+
+          <!-- Column 2: Tutoring -->
+          <div class="lg:col-span-3 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Tutoring</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../tutoring/one-to-one/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">One-to-One Tutoring</a></li>
+              <li><a href="../../tutoring/group-classes/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Group Tutoring</a></li>
+              <li><a href="../../tutoring/" class="font-body text-body-sm text-accent-orange hover:text-pure-white transition-colors duration-state-change">Book a Free Demo</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Digital Resources -->
+          <div class="lg:col-span-3 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Digital Resources</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../digital-store/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Digital Store</a></li>
+              <li><a href="../../digital-store/algebra-ebook/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">SAT Math eBooks</a></li>
+              <li><a href="../../digital-store/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Formula Sheets</a></li>
+              <li><a href="../../practice/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Practice Sheets</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Academy -->
+          <div class="lg:col-span-2 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Academy</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">About Us</a></li>
+              <li><a href="../../blog/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Blog</a></li>
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">FAQs</a></li>
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Legal & Social Row -->
+        <div class="pt-xl flex flex-col md:flex-row items-center justify-between gap-md">
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-lg">
+            <span class="font-body text-body-sm text-navy-light-text">© 2026 SAT Path Academy. All rights reserved.</span>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Privacy Policy</a>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Terms &amp; Conditions</a>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Refund Policy</a>
+          </div>
+
+          <div class="flex items-center gap-md">
+            <a href="../../about/" aria-label="SAT Path Academy on LinkedIn" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="../../about/" aria-label="SAT Path Academy on YouTube" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"></path></svg>
+            </a>
+            <a href="../../about/" aria-label="SAT Path Academy on Instagram" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    <div class="max-w-[1440px] mx-auto px-6 py-8 flex flex-wrap gap-4 border-t border-navy-muted"><a class="text-pure-white" href="https://wa.me/918107563723" rel="noopener" target="_blank">WhatsApp: +91 81075 63723</a><a class="text-pure-white" href="mailto:satpathacademy@gmail.com">Email: satpathacademy@gmail.com</a></div></footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-open');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const faqButtons = document.querySelectorAll('.faq-toggle');
+      faqButtons.forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
+          const panelId = toggle.getAttribute('aria-controls');
+          const panel = panelId ? document.getElementById(panelId) : null;
+          const icon = toggle.querySelector('.faq-icon');
+          if (!panel) return;
+          const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          if (isOpen) {
+            panel.setAttribute('hidden', '');
+            if (icon) icon.textContent = 'expand_more';
+          } else {
+            panel.removeAttribute('hidden');
+            if (icon) icon.textContent = 'expand_less';
+          }
+        });
+      });
+
+      const demoForm = document.getElementById('one-to-one-demo-form');
+      const demoConfirmation = document.getElementById('oto-demo-confirmation');
+      if (demoForm && demoConfirmation) {
+        demoForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          demoConfirmation.removeAttribute('hidden');
+          demoForm.reset();
+        });
+      }
+    })();
+  </script>
+
+<script src="../../assets/js/config.js"></script><script src="../../assets/js/site.js" defer></script></body></html>

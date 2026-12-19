@@ -1,0 +1,13 @@
+{
+  "name": "sat-path-academy",
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i scripts/input.css -o assets/css/styles.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.11",
+    "tailwindcss": "^3.4.17"
+  },
+  "private": true
+}

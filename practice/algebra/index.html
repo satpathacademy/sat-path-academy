@@ -1,0 +1,1302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAT Path Academy — SAT Algebra Practice</title><meta name="description" content="Build strong algebraic foundations, improve problem-solving accuracy, and develop the confidence to tackle SAT-style algebra questions through structured t"><link rel="canonical" href="https://YOUR-DOMAIN.com/practice/algebra/"><meta property="og:type" content="website"><meta property="og:title" content="SAT Path Academy — SAT Algebra Practice"><meta property="og:description" content="Build strong algebraic foundations, improve problem-solving accuracy, and develop the confidence to tackle SAT-style algebra questions through structured t"><meta property="og:url" content="https://YOUR-DOMAIN.com/practice/algebra/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#11223A">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="stylesheet" href="../../assets/css/styles.css"><link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml"></head>
+<body class="bg-pure-white text-charcoal font-body antialiased selection:bg-accent-orange selection:text-deep-navy">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY HEADER & NAVIGATION (Exact Parity) -->
+    <header class="sticky top-0 z-50 bg-deep-navy border-b border-navy-muted">
+      <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x h-20 flex items-center justify-between gap-lg">
+        <!-- Official SAT Path Academy Logo (Unmodified) -->
+        <a href="../../" class="flex-shrink-0 py-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange rounded-sm" aria-label="SAT Path Academy Home">
+          <img src="../../assets/images/logo-e4ea546c.svg" alt="SAT Path Academy" class="h-10 md:h-11 w-auto">
+        </a>
+
+        <!-- Desktop Primary Navigation (Strictly 6 Links) -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-xl">
+          <a href="../../" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+          <a href="../../tutoring/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Tutoring</span>
+          </a>
+          <a href="../../digital-store/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Digital Store</span>
+          </a>
+          <a href="../../practice/" class="font-label text-label-md text-pure-white border-b-2 border-accent-orange pb-xs transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Practice</span>
+          </a>
+          <a href="../../about/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">About Us</span>
+          </a>
+          <a href="../../blog/" class="font-label text-label-md text-navy-light-text hover:text-pure-white pb-xs border-b-2 border-transparent transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Blog</span>
+          </a>
+        </nav>
+
+        <!-- Right Utility & Primary CTA -->
+        <div class="flex items-center gap-md">
+          <a href="../../digital-store/" aria-label="Digital Store" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-navy-muted text-pure-white hover:bg-navy-muted transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          </a>
+
+          <a href="../../tutoring/#book-demo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-md px-lg py-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange">
+            <span data-design-text-token="label-md">Book a Free Demo</span>
+          </a>
+
+          <!-- Mobile Drawer Trigger -->
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-navy-muted text-pure-white hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-charcoal border-t border-navy-muted px-md py-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-md">
+          <a href="../../" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Home</a>
+          <a href="../../tutoring/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Tutoring</a>
+          <a href="../../digital-store/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Digital Store</a>
+          <a href="../../practice/" class="font-label text-label-lg text-pure-white py-xs border-l-2 border-accent-orange pl-md">Practice</a>
+          <a href="../../about/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">About Us</a>
+          <a href="../../blog/" class="font-label text-label-lg text-navy-light-text hover:text-pure-white py-xs pl-md">Blog</a>
+          <div class="pt-sm">
+            <a href="../../tutoring/#book-demo" class="w-full inline-flex items-center justify-center rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-lg py-md transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Book a Free Demo</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- BREADCRUMB NAVIGATION -->
+      <div class="bg-soft-ivory border-b border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x py-sm">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-xs font-label text-label-md text-charcoal-muted">
+            <a href="../../" class="hover:text-deep-navy transition-colors duration-state-change" data-design-text-token="label-md">Home</a>
+            <span class="material-symbols-outlined text-label-md text-charcoal-muted" aria-hidden="true">arrow_forward</span>
+            <a href="../../practice/" class="hover:text-deep-navy transition-colors duration-state-change" data-design-text-token="label-md">Practice</a>
+            <span class="material-symbols-outlined text-label-md text-charcoal-muted" aria-hidden="true">arrow_forward</span>
+            <span class="text-deep-navy" aria-current="page" data-design-text-token="label-md">Algebra</span>
+          </nav>
+        </div>
+      </div>
+
+      <!-- SECTION 01: HERO -->
+      <section class="relative bg-deep-navy overflow-hidden">
+        <!-- Subtle architectural coordinate grid backdrop -->
+        <div class="absolute inset-0 pointer-events-none opacity-15" aria-hidden="true">
+          <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="algebra-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+                <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#B2C7EE" stroke-width="0.6"></path>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#algebra-grid)"></rect>
+          </svg>
+        </div>
+
+        <div class="relative max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x py-2xl lg:py-section-y">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <!-- Left Editorial Copy & CTAs -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-lg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-sm rounded-full bg-navy-muted border border-charcoal-muted text-pure-white px-md py-xs font-label text-label-sm">
+                <span class="w-2 h-2 rounded-full bg-accent-orange" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">SAT Math · Algebra Domain</span>
+              </span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-pure-white text-balance">
+                Master SAT Algebra <span class="text-accent-orange">Through Focused Practice.</span>
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-navy-light-text text-pretty max-w-prose">
+                Build strong algebraic foundations, improve problem-solving accuracy, and develop the confidence to tackle SAT-style algebra questions through structured topic-wise practice.
+              </p>
+
+              <!-- Subtle Equation Reference Strip -->
+              <div class="flex flex-wrap items-center gap-sm">
+                <span class="font-mono text-math-mono text-navy-light-text bg-navy-muted border border-charcoal-muted rounded-md px-md py-xs">y = mx + b</span>
+                <span class="font-mono text-math-mono text-navy-light-text bg-navy-muted border border-charcoal-muted rounded-md px-md py-xs">ax + by = c</span>
+                <span class="font-mono text-math-mono text-navy-light-text bg-navy-muted border border-charcoal-muted rounded-md px-md py-xs">m = (y₂ − y₁) / (x₂ − x₁)</span>
+              </div>
+
+              <!-- Primary & Secondary CTAs -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md w-full sm:w-auto pt-xs">
+                <a href="#algebra-topics" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Algebra Topics</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#practice-questions" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full border border-navy-light-text text-pure-white hover:bg-navy-muted font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Practice Questions</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Editorial Academic Visual -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-xl overflow-hidden border border-navy-muted bg-charcoal">
+                <img src="../../assets/images/69b32a2aa7.webp" alt="Open SAT Algebra workbook with linear equations, coordinate plane graphs, brass ruler, and study tablet" class="w-full aspect-[4/3] object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: ALGEBRA TOPICS LIBRARY -->
+      <section id="algebra-topics" class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Algebra Topics Library</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Explore SAT Algebra Topics
+            </h2>
+            <p class="font-body text-body-lg text-charcoal-muted text-pretty" data-design-text-token="body-lg">
+              Choose a topic, strengthen your concepts, and practise the mathematical skills essential for SAT success.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+            <!-- Topic 1 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">calculate</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Foundation</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">3x + 7 = 5x − 9</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Linear Equations in One Variable</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Solving linear equations.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Variables on both sides.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Equations with fractions and decimals.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/linear-equations/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Topic 2 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">show_chart</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Foundation – Intermediate</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">y = mx + b</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Linear Equations in Two Variables</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Understanding linear equations.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Slope and intercept.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Graph interpretation.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/linear-equations/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Topic 3 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">hub</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Intermediate</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">2x + y = 11, x − y = 4</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Systems of Linear Equations</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Solving by substitution.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Solving by elimination.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Number of solutions and graphical interpretation.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/systems-of-equations/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Topic 4 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">compare_arrows</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Intermediate</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">−3 &lt; 2x + 1 ≤ 9</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Linear Inequalities</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Solving inequalities.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Compound inequalities.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Graphing inequalities.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/inequalities/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Topic 5 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">functions</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Foundation – Intermediate</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">3(2x − 4) + 5x</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Algebraic Expressions</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Simplifying expressions.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Expanding expressions.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Factoring and equivalent expressions.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/algebraic-expressions/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Topic 6 -->
+            <article data-component-id="card-standard" data-component-type="card" data-component-variant="standard" class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <div class="w-11 h-11 rounded-lg bg-pure-white border border-light-outline-variant flex items-center justify-center text-deep-navy">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">article</span>
+                  </div>
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Intermediate – Advanced</span>
+                </div>
+
+                <div class="bg-pure-white border border-light-outline-variant rounded-md px-md py-sm">
+                  <span class="font-mono text-math-mono text-deep-navy">C(h) = 45h + 120</span>
+                </div>
+
+                <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Word Problems and Algebraic Modelling</h3>
+
+                <ul class="flex flex-col gap-xs font-body text-body-sm text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Translating statements into equations.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Real-world applications.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-0.5 flex-shrink-0" aria-hidden="true">check</span>
+                    <span data-design-text-token="body-sm">Formulating mathematical models.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../../practice/algebra/word-problems/" class="inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore Topic</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03: PRACTICE BY DIFFICULTY -->
+      <section class="bg-soft-ivory py-2xl lg:py-section-y border-y border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Practice by Difficulty</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Choose Your Practice Level
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-lg items-stretch">
+            <!-- Foundation -->
+            <div class="bg-pure-white rounded-xl border border-light-outline-variant p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <span class="inline-flex items-center rounded-full bg-soft-ivory border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Level 01</span>
+                  <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">foundation</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-deep-navy" data-design-text-token="headline-md">Foundation</h3>
+                <ul class="flex flex-col gap-sm font-body text-body-md text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Build conceptual understanding.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Practise essential algebraic operations.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Develop accuracy in basic problems.</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="#practice-questions" data-level-select="0" class="level-jump-btn inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Start Practising</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- Intermediate -->
+            <div class="bg-navy-tint rounded-xl border border-navy-border p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <span class="inline-flex items-center rounded-full bg-pure-white border border-navy-border px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Level 02</span>
+                  <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">trending_up</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-deep-navy" data-design-text-token="headline-md">Intermediate</h3>
+                <ul class="flex flex-col gap-sm font-body text-body-md text-charcoal-muted">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Solve multi-step equations.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Apply algebraic concepts.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-deep-navy mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Improve problem-solving techniques.</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="#practice-questions" data-level-select="1" class="level-jump-btn inline-flex items-center gap-sm font-label text-label-md text-deep-navy hover:text-accent-orange-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Start Practising</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- Advanced -->
+            <div class="bg-deep-navy rounded-xl border border-navy-muted p-xl flex flex-col justify-between gap-lg h-full">
+              <div class="flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <span class="inline-flex items-center rounded-full bg-navy-muted border border-charcoal-muted px-md py-xs font-label text-label-sm text-accent-orange" data-design-text-token="label-sm">Level 03</span>
+                  <span class="material-symbols-outlined text-accent-orange" aria-hidden="true">workspace_premium</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-pure-white" data-design-text-token="headline-md">Advanced</h3>
+                <ul class="flex flex-col gap-sm font-body text-body-md text-navy-light-text">
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-accent-orange mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Tackle challenging SAT-style problems.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-accent-orange mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Develop analytical thinking.</span>
+                  </li>
+                  <li class="flex items-start gap-sm">
+                    <span class="material-symbols-outlined text-label-lg text-accent-orange mt-1 flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Improve efficiency and accuracy.</span>
+                  </li>
+                </ul>
+              </div>
+              <a href="#practice-questions" data-level-select="2" class="level-jump-btn inline-flex items-center gap-sm font-label text-label-md text-accent-orange hover:text-pure-white transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Start Practising</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04: FEATURED SAT ALGEBRA PRACTICE QUESTIONS (Frontend Demo) -->
+      <section id="practice-questions" class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-lg mb-2xl">
+            <div class="max-w-2xl flex flex-col gap-sm">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Interactive Practice Demonstration</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Try SAT Algebra Practice Questions
+              </h2>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Frontend demonstration featuring three original SAT-style algebra problems. Select an option, check your answer, and review the step-by-step solution.
+              </p>
+            </div>
+
+            <!-- Question Selector Tabs -->
+            <div role="tablist" aria-label="Sample Practice Questions" class="flex flex-wrap items-center gap-sm">
+              <button type="button" role="tab" aria-selected="true" data-q-index="0" class="q-tab-btn inline-flex items-center gap-xs rounded-full bg-deep-navy text-pure-white border border-deep-navy px-lg py-sm font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Q1 · Foundation</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-q-index="1" class="q-tab-btn inline-flex items-center gap-xs rounded-full bg-soft-ivory text-deep-navy border border-light-outline-variant hover:border-navy-border px-lg py-sm font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Q2 · Intermediate</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-q-index="2" class="q-tab-btn inline-flex items-center gap-xs rounded-full bg-soft-ivory text-deep-navy border border-light-outline-variant hover:border-navy-border px-lg py-sm font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Q3 · Advanced</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Question Workspace -->
+          <div class="max-w-4xl mx-auto bg-soft-ivory rounded-xl border border-light-outline-variant p-xl md:p-2xl flex flex-col gap-xl">
+            <!-- Question Header -->
+            <div class="flex flex-wrap items-center justify-between gap-md pb-md border-b border-light-outline-variant">
+              <div class="flex items-center gap-sm">
+                <span id="q-badge" class="inline-flex items-center rounded-full bg-pure-white border border-light-outline-variant px-md py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Question 1 — Foundation</span>
+                <span class="font-label text-label-sm text-charcoal-muted" data-design-text-token="label-sm">Original SAT-Style Practice</span>
+              </div>
+              <span id="q-progress" class="font-mono text-math-mono text-charcoal-muted tabular-nums">1 / 3</span>
+            </div>
+
+            <!-- Question Stem -->
+            <div class="bg-pure-white rounded-lg border border-light-outline-variant p-xl">
+              <p id="q-prompt" class="font-headline text-headline-md text-deep-navy text-pretty" data-design-text-token="headline-md">
+                If <span class="font-mono text-deep-navy">3x + 7 = 22</span>, what is the value of <span class="font-mono text-deep-navy">x</span>?
+              </p>
+            </div>
+
+            <!-- Four Selectable Answer Options -->
+            <div id="q-options" role="radiogroup" aria-labelledby="q-prompt" class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <button type="button" role="radio" aria-checked="false" data-opt="A" class="q-option-btn bg-pure-white rounded-lg border border-light-outline-variant hover:border-deep-navy px-lg py-md flex items-center gap-md text-left transition-colors duration-state-change">
+                <span class="q-opt-letter w-9 h-9 rounded-full bg-soft-ivory border border-light-outline-variant flex items-center justify-center font-label text-label-md text-deep-navy flex-shrink-0">A</span>
+                <span class="q-opt-value font-mono text-body-lg text-deep-navy tabular-nums">3</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" data-opt="B" class="q-option-btn bg-pure-white rounded-lg border border-light-outline-variant hover:border-deep-navy px-lg py-md flex items-center gap-md text-left transition-colors duration-state-change">
+                <span class="q-opt-letter w-9 h-9 rounded-full bg-soft-ivory border border-light-outline-variant flex items-center justify-center font-label text-label-md text-deep-navy flex-shrink-0">B</span>
+                <span class="q-opt-value font-mono text-body-lg text-deep-navy tabular-nums">5</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" data-opt="C" class="q-option-btn bg-pure-white rounded-lg border border-light-outline-variant hover:border-deep-navy px-lg py-md flex items-center gap-md text-left transition-colors duration-state-change">
+                <span class="q-opt-letter w-9 h-9 rounded-full bg-soft-ivory border border-light-outline-variant flex items-center justify-center font-label text-label-md text-deep-navy flex-shrink-0">C</span>
+                <span class="q-opt-value font-mono text-body-lg text-deep-navy tabular-nums">7</span>
+              </button>
+              <button type="button" role="radio" aria-checked="false" data-opt="D" class="q-option-btn bg-pure-white rounded-lg border border-light-outline-variant hover:border-deep-navy px-lg py-md flex items-center gap-md text-left transition-colors duration-state-change">
+                <span class="q-opt-letter w-9 h-9 rounded-full bg-soft-ivory border border-light-outline-variant flex items-center justify-center font-label text-label-md text-deep-navy flex-shrink-0">D</span>
+                <span class="q-opt-value font-mono text-body-lg text-deep-navy tabular-nums">9</span>
+              </button>
+            </div>
+
+            <!-- Feedback Banner (Hidden until Submit Answer) -->
+            <div id="q-feedback" hidden class="rounded-lg border p-lg flex items-start gap-md">
+              <span id="q-feedback-icon" class="material-symbols-outlined text-title-md flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-xs">
+                <p id="q-feedback-title" class="font-headline text-title-md" data-design-text-token="title-md"></p>
+                <p id="q-feedback-text" class="font-body text-body-sm text-charcoal-muted" data-design-text-token="body-sm"></p>
+              </div>
+            </div>
+
+            <!-- Step-by-Step Explanation Panel (Hidden until Show Explanation) -->
+            <div id="q-explanation-box" hidden class="bg-pure-white rounded-lg border border-navy-border p-lg flex flex-col gap-sm">
+              <span class="font-label text-label-sm text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-sm">Step-by-Step Solution</span>
+              <div id="q-explanation-body" class="font-mono text-math-mono text-deep-navy flex flex-col gap-xs"></div>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-md pt-md border-t border-light-outline-variant">
+              <div class="flex flex-wrap items-center gap-md">
+                <button id="q-submit-btn" type="button" class="inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-md px-xl py-md transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Submit Answer</span>
+                </button>
+                <button id="q-explain-btn" type="button" class="inline-flex items-center justify-center gap-sm rounded-full bg-pure-white border border-navy-border hover:border-deep-navy text-deep-navy font-label text-label-md px-lg py-md transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Show Explanation</span>
+                </button>
+              </div>
+
+              <button id="q-next-btn" type="button" class="inline-flex items-center justify-center gap-sm rounded-full bg-deep-navy hover:bg-navy-muted text-pure-white font-label text-label-md px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Next Question</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: SAT ALGEBRA STUDY RESOURCES -->
+      <section class="bg-soft-ivory py-2xl lg:py-section-y border-y border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Reference &amp; Study Materials</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Study Resources for SAT Algebra
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+            <!-- Resource 1 -->
+            <article class="bg-pure-white rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <!-- Document Preview Header -->
+                <div class="bg-navy-tint border-b border-navy-border p-lg flex flex-col gap-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center rounded-full bg-pure-white border border-navy-border px-sm py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">PDF</span>
+                    <span class="font-label text-label-sm text-charcoal-muted" data-design-text-token="label-sm">Coming Soon</span>
+                  </div>
+                  <div class="bg-pure-white rounded-md border border-navy-border p-md font-mono text-math-mono text-deep-navy flex flex-col gap-xs">
+                    <span>m = (y₂ − y₁) / (x₂ − x₁)</span>
+                    <span class="text-charcoal-muted">y − y₁ = m(x − x₁)</span>
+                  </div>
+                </div>
+                <div class="p-lg flex flex-col gap-sm">
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Algebra Formula Sheet</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Compact reference sheet covering slope, intercepts, linear models, and inequality rules.
+                  </p>
+                </div>
+              </div>
+              <div class="px-lg pb-lg">
+                <span class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-soft-ivory border border-light-outline-variant text-charcoal-muted font-label text-label-md px-md py-sm" data-design-text-token="label-md">
+                  View Resource · Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- Resource 2 -->
+            <article class="bg-pure-white rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="bg-navy-tint border-b border-navy-border p-lg flex flex-col gap-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center rounded-full bg-pure-white border border-navy-border px-sm py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Digital Resource</span>
+                    <span class="font-label text-label-sm text-charcoal-muted" data-design-text-token="label-sm">Coming Soon</span>
+                  </div>
+                  <div class="bg-pure-white rounded-md border border-navy-border p-md font-mono text-math-mono text-deep-navy flex flex-col gap-xs">
+                    <span>ax + b = cx + d</span>
+                    <span class="text-charcoal-muted">One / Zero / Infinite</span>
+                  </div>
+                </div>
+                <div class="p-lg flex flex-col gap-sm">
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Algebra Concept Notes</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Clear conceptual summaries and worked examples for every core SAT Algebra subtopic.
+                  </p>
+                </div>
+              </div>
+              <div class="px-lg pb-lg">
+                <span class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-soft-ivory border border-light-outline-variant text-charcoal-muted font-label text-label-md px-md py-sm" data-design-text-token="label-md">
+                  View Resource · Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- Resource 3 -->
+            <article class="bg-pure-white rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="bg-navy-tint border-b border-navy-border p-lg flex flex-col gap-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center rounded-full bg-pure-white border border-navy-border px-sm py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">PDF</span>
+                    <span class="font-label text-label-sm text-charcoal-muted" data-design-text-token="label-sm">Coming Soon</span>
+                  </div>
+                  <div class="bg-pure-white rounded-md border border-navy-border p-md font-mono text-math-mono text-deep-navy flex flex-col gap-xs">
+                    <span>2(x + 3) = 18</span>
+                    <span class="text-charcoal-muted">4x − 3 = 2x + 9</span>
+                  </div>
+                </div>
+                <div class="p-lg flex flex-col gap-sm">
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">SAT Algebra Practice Worksheets</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Printable topic-wise drill sets organized by Foundation, Intermediate, and Advanced stages.
+                  </p>
+                </div>
+              </div>
+              <div class="px-lg pb-lg">
+                <span class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-soft-ivory border border-light-outline-variant text-charcoal-muted font-label text-label-md px-md py-sm" data-design-text-token="label-md">
+                  View Resource · Coming Soon
+                </span>
+              </div>
+            </article>
+
+            <!-- Resource 4 -->
+            <article class="bg-pure-white rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <div class="bg-navy-tint border-b border-navy-border p-lg flex flex-col gap-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center rounded-full bg-pure-white border border-navy-border px-sm py-xs font-label text-label-sm text-deep-navy" data-design-text-token="label-sm">Digital Resource</span>
+                    <span class="font-label text-label-sm text-charcoal-muted" data-design-text-token="label-sm">Coming Soon</span>
+                  </div>
+                  <div class="bg-pure-white rounded-md border border-navy-border p-md font-mono text-math-mono text-deep-navy flex flex-col gap-xs">
+                    <span>Review Checklist</span>
+                    <span class="text-charcoal-muted">Common Pitfalls</span>
+                  </div>
+                </div>
+                <div class="p-lg flex flex-col gap-sm">
+                  <h3 class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Algebra Revision Guide</h3>
+                  <p class="font-body text-body-sm text-charcoal-muted text-pretty" data-design-text-token="body-sm">
+                    Structured pre-test review guide highlighting key patterns, translation traps, and time-saving checks.
+                  </p>
+                </div>
+              </div>
+              <div class="px-lg pb-lg">
+                <span class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-soft-ivory border border-light-outline-variant text-charcoal-muted font-label text-label-md px-md py-sm" data-design-text-token="label-md">
+                  View Resource · Coming Soon
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: LEARNING ROADMAP -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="max-w-2xl mb-2xl flex flex-col gap-sm">
+            <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Learning Roadmap</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Your SAT Algebra Learning Path
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-4 gap-lg items-stretch">
+            <!-- Step 1 -->
+            <div class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded-full bg-deep-navy text-pure-white font-headline text-title-md flex items-center justify-center tabular-nums">1</span>
+                <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">menu_book</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Understand the Concepts</h3>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Learn the fundamental algebraic principles.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded-full bg-deep-navy text-pure-white font-headline text-title-md flex items-center justify-center tabular-nums">2</span>
+                <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">edit_note</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Practise Topic-wise Questions</h3>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Develop accuracy through focused practice.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded-full bg-deep-navy text-pure-white font-headline text-title-md flex items-center justify-center tabular-nums">3</span>
+                <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">layers</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Solve Mixed Problems</h3>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Apply different algebraic concepts together.
+              </p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl flex flex-col gap-md h-full">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded-full bg-accent-orange text-deep-navy font-headline text-title-md flex items-center justify-center tabular-nums">4</span>
+                <span class="material-symbols-outlined text-deep-navy" aria-hidden="true">task_alt</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Review and Improve</h3>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Understand mistakes and improve problem-solving strategies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07: DIGITAL STORE PROMOTION -->
+      <section class="bg-soft-ivory py-2xl lg:py-section-y border-y border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="bg-pure-white rounded-xl border border-light-outline-variant p-xl md:p-2xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+            <div class="lg:col-span-6 flex flex-col items-start gap-lg">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Digital Study Library</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Take Your Algebra Preparation Further.
+              </h2>
+              <p class="font-body text-body-lg text-charcoal-muted text-pretty max-w-prose" data-design-text-token="body-lg">
+                Explore structured SAT Math eBooks, algebra workbooks, formula sheets, and carefully organized study material.
+              </p>
+              <a href="../../digital-store/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full bg-deep-navy hover:bg-navy-muted text-pure-white font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Digital Store</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-soft-ivory">
+                <img src="../../assets/images/84f3d8bfd3.webp" alt="SAT Path Academy Algebra eBook and structured study workbook preview" class="w-full aspect-[4/3] object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08: EXPERT TUTORING PROMOTION -->
+      <section class="bg-pure-white py-2xl lg:py-section-y">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="bg-soft-ivory rounded-xl border border-light-outline-variant p-xl md:p-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-xl">
+            <div class="max-w-2xl flex flex-col gap-sm">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Online SAT Math Tutoring</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Need Personalised Help with SAT Algebra?
+              </h2>
+              <p class="font-body text-body-lg text-charcoal-muted text-pretty" data-design-text-token="body-lg">
+                Get expert guidance, clear explanations, and structured SAT Math preparation through personalised online tutoring.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md flex-shrink-0">
+              <a href="../../tutoring/one-to-one/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full bg-deep-navy hover:bg-navy-muted text-pure-white font-label text-label-md px-lg py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Explore One-to-One Tutoring</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../../tutoring/#book-demo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Book a Free Demo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 09: FREQUENTLY ASKED QUESTIONS -->
+      <section class="bg-soft-ivory py-2xl lg:py-section-y border-t border-light-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-sm">
+              <span class="font-label text-label-md text-charcoal-muted uppercase tracking-wider" data-design-text-token="label-md">Frequently Asked Questions</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+                Questions About SAT Algebra
+              </h2>
+              <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                Clear answers on algebra topics, practice levels, study resources, and tutoring support.
+              </p>
+            </div>
+
+            <div class="lg:col-span-8 flex flex-col gap-md">
+              <!-- FAQ 1 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="true" aria-controls="alg-faq-1" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">What algebra topics are covered in SAT Math?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_less</span>
+                </button>
+                <div id="alg-faq-1" class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    SAT Algebra covers linear equations in one and two variables, systems of linear equations, linear inequalities, algebraic expressions, and real-world linear modelling word problems.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-2" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">How should I start preparing for SAT Algebra?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-2" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Start by reviewing core concepts in linear equations and expressions, practise Foundation-level problems for accuracy, and then progress to multi-step and mixed SAT-style questions.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-3" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Can I practise algebra topic by topic?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-3" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. You can focus on individual topics—such as linear equations, systems, inequalities, or word problems—before combining them in mixed practice sets.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-4" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Are the questions suitable for beginners?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-4" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. Our Foundation practice level is designed for students building core algebraic fluency before stepping up to Intermediate and Advanced SAT-style problems.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-5" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">What is the difference between foundation and advanced practice?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-5" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Foundation practice focuses on direct equations and core operations, whereas Advanced practice introduces multi-step reasoning, parameter questions, and analytical word problems.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 6 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-6" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Where can I find SAT Algebra worksheets and eBooks?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-6" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    You can explore our downloadable SAT Algebra eBooks, formula handbooks, and structured workbooks in the <a href="../../digital-store/" class="text-deep-navy underline hover:text-accent-orange-hover">Digital Store</a>.
+                  </p>
+                </div>
+              </div>
+
+              <!-- FAQ 7 -->
+              <div class="bg-pure-white rounded-lg border border-light-outline-variant overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="alg-faq-7" class="faq-toggle w-full px-xl py-lg flex items-center justify-between gap-md text-left">
+                  <span class="font-headline text-headline-sm text-deep-navy" data-design-text-token="headline-sm">Can I get personal guidance for SAT Algebra?</span>
+                  <span class="material-symbols-outlined text-deep-navy faq-icon flex-shrink-0" aria-hidden="true">expand_more</span>
+                </button>
+                <div id="alg-faq-7" hidden class="px-xl pb-lg">
+                  <p class="font-body text-body-md text-charcoal-muted text-pretty" data-design-text-token="body-md">
+                    Yes. You can book a free demo or enrol in <a href="../../tutoring/one-to-one/" class="text-deep-navy underline hover:text-accent-orange-hover">One-to-One Personal Tutoring</a> for tailored explanations and guided practice.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: FINAL CTA -->
+      <section class="relative bg-deep-navy py-2xl lg:py-section-y overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x text-center">
+          <div class="max-w-3xl mx-auto flex flex-col items-center gap-lg">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance" data-design-text-token="headline-lg">
+              Build Strong Algebra Skills. Move Closer to Your SAT Goal.
+            </h2>
+            <p class="font-body text-body-lg text-navy-light-text text-pretty max-w-prose" data-design-text-token="body-lg">
+              Start practising today and develop the confidence to solve SAT Math problems with clarity and accuracy.
+            </p>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md pt-xs">
+              <a href="#practice-questions" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm rounded-full bg-accent-orange hover:bg-accent-orange-hover text-deep-navy font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Start Algebra Practice</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../../tutoring/#book-demo" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full border border-navy-light-text text-pure-white hover:bg-navy-muted font-label text-label-lg px-xl py-md transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Book a Free Demo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SECTION 11: PROFESSIONAL FOOTER (Exact Parity) -->
+    <footer class="bg-charcoal text-pure-white border-t border-navy-muted">
+      <div class="max-w-[1440px] mx-auto px-md md:px-xl lg:px-page-x py-2xl lg:py-3xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-2xl pb-2xl border-b border-navy-muted">
+          <!-- Column 1: Brand -->
+          <div class="lg:col-span-4 flex flex-col gap-md">
+            <a href="../../" class="inline-block w-fit" aria-label="SAT Path Academy Home">
+              <img src="../../assets/images/logo-e4ea546c.svg" alt="SAT Path Academy" class="h-10 w-auto">
+            </a>
+            <p class="font-body text-body-sm text-navy-light-text max-w-xs text-pretty" data-design-text-token="body-sm">
+              International online SAT Mathematics education offering personalized tutoring and thoughtfully crafted digital study resources.
+            </p>
+          </div>
+
+          <!-- Column 2: Tutoring -->
+          <div class="lg:col-span-3 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Tutoring</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../tutoring/one-to-one/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">One-to-One Tutoring</a></li>
+              <li><a href="../../tutoring/group-classes/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Group Tutoring</a></li>
+              <li><a href="../../tutoring/" class="font-body text-body-sm text-accent-orange hover:text-pure-white transition-colors duration-state-change">Book a Free Demo</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Digital Resources -->
+          <div class="lg:col-span-3 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Digital Resources</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../digital-store/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Digital Store</a></li>
+              <li><a href="../../digital-store/algebra-ebook/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">SAT Math eBooks</a></li>
+              <li><a href="../../digital-store/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Formula Sheets</a></li>
+              <li><a href="../../practice/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Practice Sheets</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Academy -->
+          <div class="lg:col-span-2 flex flex-col gap-md">
+            <h3 class="font-headline text-label-lg text-pure-white" data-design-text-token="label-lg">Academy</h3>
+            <ul class="flex flex-col gap-sm">
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">About Us</a></li>
+              <li><a href="../../blog/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Blog</a></li>
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">FAQs</a></li>
+              <li><a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white transition-colors duration-state-change">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Legal & Social Row -->
+        <div class="pt-xl flex flex-col md:flex-row items-center justify-between gap-md">
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-lg">
+            <span class="font-body text-body-sm text-navy-light-text">© 2026 SAT Path Academy. All rights reserved.</span>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Privacy Policy</a>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Terms &amp; Conditions</a>
+            <a href="../../about/" class="font-body text-body-sm text-navy-light-text hover:text-pure-white">Refund Policy</a>
+          </div>
+
+          <div class="flex items-center gap-md">
+            <a href="../../about/" aria-label="SAT Path Academy on LinkedIn" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="../../about/" aria-label="SAT Path Academy on YouTube" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"></path></svg>
+            </a>
+            <a href="../../about/" aria-label="SAT Path Academy on Instagram" class="w-9 h-9 rounded-full border border-navy-muted flex items-center justify-center text-navy-light-text hover:text-pure-white hover:border-pure-white transition-colors duration-state-change">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    <div class="max-w-[1440px] mx-auto px-6 py-8 flex flex-wrap gap-4 border-t border-navy-muted"><a class="text-pure-white" href="https://wa.me/918107563723" rel="noopener" target="_blank">WhatsApp: +91 81075 63723</a><a class="text-pure-white" href="mailto:satpathacademy@gmail.com">Email: satpathacademy@gmail.com</a></div></footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-open');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const faqButtons = document.querySelectorAll('.faq-toggle');
+      faqButtons.forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
+          const panelId = toggle.getAttribute('aria-controls');
+          const panel = panelId ? document.getElementById(panelId) : null;
+          const icon = toggle.querySelector('.faq-icon');
+          if (!panel) return;
+          const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          if (isOpen) {
+            panel.setAttribute('hidden', '');
+            if (icon) icon.textContent = 'expand_more';
+          } else {
+            panel.removeAttribute('hidden');
+            if (icon) icon.textContent = 'expand_less';
+          }
+        });
+      });
+
+      // Interactive SAT Algebra Practice Questions (Frontend Demonstration)
+      const questions = [
+        {
+          badge: 'Question 1 — Foundation',
+          prompt: 'If 3x + 7 = 22, what is the value of x?',
+          options: { A: '3', B: '5', C: '7', D: '9' },
+          correct: 'B',
+          explanation: [
+            'Subtract 7 from both sides: 3x = 15',
+            'Divide both sides by 3: x = 5.'
+          ]
+        },
+        {
+          badge: 'Question 2 — Intermediate',
+          prompt: 'If 2(x + 3) = 18, what is the value of x?',
+          options: { A: '3', B: '5', C: '6', D: '9' },
+          correct: 'C',
+          explanation: [
+            '2(x + 3) = 18',
+            'Divide both sides by 2: x + 3 = 9',
+            'Subtract 3 from both sides: x = 6.'
+          ]
+        },
+        {
+          badge: 'Question 3 — Advanced',
+          prompt: 'If 4x − 3 = 2x + 9, what is the value of 2x?',
+          options: { A: '6', B: '9', C: '12', D: '15' },
+          correct: 'C',
+          explanation: [
+            'Collect x-terms on the left and constants on the right: 4x − 2x = 9 + 3',
+            'Simplify directly for 2x: 2x = 12.'
+          ]
+        }
+      ];
+
+      let currentIndex = 0;
+      let selectedOption = null;
+      let explanationVisible = false;
+
+      const qBadge = document.getElementById('q-badge');
+      const qProgress = document.getElementById('q-progress');
+      const qPrompt = document.getElementById('q-prompt');
+      const qOptionButtons = Array.prototype.slice.call(document.querySelectorAll('.q-option-btn'));
+      const qTabButtons = Array.prototype.slice.call(document.querySelectorAll('.q-tab-btn'));
+      const qFeedback = document.getElementById('q-feedback');
+      const qFeedbackIcon = document.getElementById('q-feedback-icon');
+      const qFeedbackTitle = document.getElementById('q-feedback-title');
+      const qFeedbackText = document.getElementById('q-feedback-text');
+      const qExplanationBox = document.getElementById('q-explanation-box');
+      const qExplanationBody = document.getElementById('q-explanation-body');
+      const qSubmitBtn = document.getElementById('q-submit-btn');
+      const qExplainBtn = document.getElementById('q-explain-btn');
+      const qNextBtn = document.getElementById('q-next-btn');
+
+      function renderQuestion(index) {
+        currentIndex = index;
+        selectedOption = null;
+        explanationVisible = false;
+        const item = questions[index];
+
+        if (qBadge) qBadge.textContent = item.badge;
+        if (qProgress) qProgress.textContent = (index + 1) + ' / ' + questions.length;
+        if (qPrompt) qPrompt.textContent = item.prompt;
+
+        qOptionButtons.forEach(function (btnEl) {
+          const opt = btnEl.getAttribute('data-opt');
+          const valSpan = btnEl.querySelector('.q-opt-value');
+          const letterSpan = btnEl.querySelector('.q-opt-letter');
+          if (valSpan && opt) valSpan.textContent = item.options[opt];
+          btnEl.setAttribute('aria-checked', 'false');
+          btnEl.classList.remove('border-deep-navy', 'bg-navy-tint');
+          btnEl.classList.add('border-light-outline-variant', 'bg-pure-white');
+          if (letterSpan) {
+            letterSpan.classList.remove('bg-deep-navy', 'text-pure-white', 'border-deep-navy');
+            letterSpan.classList.add('bg-soft-ivory', 'text-deep-navy', 'border-light-outline-variant');
+          }
+        });
+
+        qTabButtons.forEach(function (tabEl, idx) {
+          const active = idx === index;
+          tabEl.setAttribute('aria-selected', active ? 'true' : 'false');
+          if (active) {
+            tabEl.classList.remove('bg-soft-ivory', 'text-deep-navy', 'border-light-outline-variant');
+            tabEl.classList.add('bg-deep-navy', 'text-pure-white', 'border-deep-navy');
+          } else {
+            tabEl.classList.remove('bg-deep-navy', 'text-pure-white', 'border-deep-navy');
+            tabEl.classList.add('bg-soft-ivory', 'text-deep-navy', 'border-light-outline-variant');
+          }
+        });
+
+        if (qFeedback) qFeedback.setAttribute('hidden', '');
+        if (qExplanationBox) qExplanationBox.setAttribute('hidden', '');
+        if (qExplainBtn) {
+          const labelSpan = qExplainBtn.querySelector('span');
+          if (labelSpan) labelSpan.textContent = 'Show Explanation';
+        }
+        if (qExplanationBody) {
+          qExplanationBody.innerHTML = '';
+          item.explanation.forEach(function (line) {
+            const p = document.createElement('span');
+            p.textContent = line;
+            qExplanationBody.appendChild(p);
+          });
+        }
+      }
+
+      qOptionButtons.forEach(function (btnEl) {
+        btnEl.addEventListener('click', function () {
+          selectedOption = btnEl.getAttribute('data-opt');
+          qOptionButtons.forEach(function (other) {
+            const isSel = other === btnEl;
+            const letterSpan = other.querySelector('.q-opt-letter');
+            other.setAttribute('aria-checked', isSel ? 'true' : 'false');
+            if (isSel) {
+              other.classList.remove('border-light-outline-variant', 'bg-pure-white');
+              other.classList.add('border-deep-navy', 'bg-navy-tint');
+              if (letterSpan) {
+                letterSpan.classList.remove('bg-soft-ivory', 'text-deep-navy', 'border-light-outline-variant');
+                letterSpan.classList.add('bg-deep-navy', 'text-pure-white', 'border-deep-navy');
+              }
+            } else {
+              other.classList.remove('border-deep-navy', 'bg-navy-tint');
+              other.classList.add('border-light-outline-variant', 'bg-pure-white');
+              if (letterSpan) {
+                letterSpan.classList.remove('bg-deep-navy', 'text-pure-white', 'border-deep-navy');
+                letterSpan.classList.add('bg-soft-ivory', 'text-deep-navy', 'border-light-outline-variant');
+              }
+            }
+          });
+        });
+      });
+
+      if (qSubmitBtn) {
+        qSubmitBtn.addEventListener('click', function () {
+          if (!qFeedback || !qFeedbackIcon || !qFeedbackTitle || !qFeedbackText) return;
+          const item = questions[currentIndex];
+          qFeedback.removeAttribute('hidden');
+          if (!selectedOption) {
+            qFeedback.className = 'rounded-lg border border-navy-border bg-pure-white p-lg flex items-start gap-md';
+            qFeedbackIcon.textContent = 'info';
+            qFeedbackIcon.className = 'material-symbols-outlined text-title-md text-deep-navy flex-shrink-0 mt-0.5';
+            qFeedbackTitle.textContent = 'Select an option first';
+            qFeedbackTitle.className = 'font-headline text-title-md text-deep-navy';
+            qFeedbackText.textContent = 'Choose A, B, C, or D above, then click Submit Answer.';
+            return;
+          }
+          if (selectedOption === item.correct) {
+            qFeedback.className = 'rounded-lg border border-success bg-pure-white p-lg flex items-start gap-md';
+            qFeedbackIcon.textContent = 'check_circle';
+            qFeedbackIcon.className = 'material-symbols-outlined text-title-md text-success flex-shrink-0 mt-0.5';
+            qFeedbackTitle.textContent = 'Correct — Option ' + item.correct + ' (' + item.options[item.correct] + ')';
+            qFeedbackTitle.className = 'font-headline text-title-md text-deep-navy';
+            qFeedbackText.textContent = 'Well done. Review the step-by-step solution below or move to the next question.';
+          } else {
+            qFeedback.className = 'rounded-lg border border-error bg-pure-white p-lg flex items-start gap-md';
+            qFeedbackIcon.textContent = 'cancel';
+            qFeedbackIcon.className = 'material-symbols-outlined text-title-md text-error flex-shrink-0 mt-0.5';
+            qFeedbackTitle.textContent = 'Not quite — Option ' + selectedOption + ' is incorrect';
+            qFeedbackTitle.className = 'font-headline text-title-md text-deep-navy';
+            qFeedbackText.textContent = 'The correct answer is Option ' + item.correct + ' (' + item.options[item.correct] + '). Click Show Explanation to see the steps.';
+          }
+        });
+      }
+
+      if (qExplainBtn && qExplanationBox) {
+        qExplainBtn.addEventListener('click', function () {
+          explanationVisible = !explanationVisible;
+          const labelSpan = qExplainBtn.querySelector('span');
+          if (explanationVisible) {
+            qExplanationBox.removeAttribute('hidden');
+            if (labelSpan) labelSpan.textContent = 'Hide Explanation';
+          } else {
+            qExplanationBox.setAttribute('hidden', '');
+            if (labelSpan) labelSpan.textContent = 'Show Explanation';
+          }
+        });
+      }
+
+      if (qNextBtn) {
+        qNextBtn.addEventListener('click', function () {
+          const next = (currentIndex + 1) % questions.length;
+          renderQuestion(next);
+        });
+      }
+
+      qTabButtons.forEach(function (tabEl) {
+        tabEl.addEventListener('click', function () {
+          const idx = parseInt(tabEl.getAttribute('data-q-index') || '0', 10);
+          renderQuestion(idx);
+        });
+      });
+
+      document.querySelectorAll('.level-jump-btn').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const idx = parseInt(link.getAttribute('data-level-select') || '0', 10);
+          renderQuestion(idx);
+        });
+      });
+
+      renderQuestion(0);
+    })();
+  </script>
+
+
+<script src="../../assets/js/config.js"></script><script src="../../assets/js/site.js" defer></script></body></html>
