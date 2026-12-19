@@ -1,0 +1,23 @@
+name: Deploy to GitHub Pages
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set site URL
+        run: |
+          if [ -f CNAME ]; then URL="https://$(tr -d ' \r\n' < CNAME)"; else URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"; fi
+          grep -rl "https://YOUR-DOMAIN.com" --include=*.html --include=*.xml --include=*.txt . | xargs -r sed -i "s#https://YOUR-DOMAIN.com#$URL#g"
+      - name: Remove non-site files
+        run: rm -rf node_modules scripts package*.json tailwind.config.js .github
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+      - id: d
+        uses: actions/deploy-pages@v4
