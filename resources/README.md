@@ -16,3 +16,8 @@ Optional: add a same-name `.json` next to it for a custom title and short descri
 Categories: ebooks, worksheets, formula-sheets, notes, mock-tests. Leave `superprofileUrl` empty to show "Enquire on WhatsApp".
 
 Commit to `main`; the site rebuilds in ~1-2 minutes. Free worksheets, notes, formula sheets and mock tests also appear on the Practice page.
+
+## Blog posts
+See content/blog/README.md: add a .md file in content/blog/ and commit.
+## Topic pages
+If a file name contains linear-equations, systems-of-equations, inequalities, algebraic-expressions or word-problems, it also appears on that topic page.

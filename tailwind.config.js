@@ -2,7 +2,7 @@
 
 module.exports = {
   darkMode: 'class',
-  content:['./index.html','./*/**/index.html','./assets/js/*.js'],
+  content:['./index.html','./*/**/index.html','./assets/js/*.js','./scripts/*.mjs','./scripts/*.py'],
   plugins:[require('@tailwindcss/forms'),require('@tailwindcss/container-queries')],
   theme: {
     extend: {
