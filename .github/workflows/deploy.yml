@@ -14,6 +14,10 @@ jobs:
         run: |
           if [ -f CNAME ]; then URL="https://$(tr -d ' \r\n' < CNAME)"; else URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"; fi
           grep -rl "https://YOUR-DOMAIN.com" --include=*.html --include=*.xml --include=*.txt . | xargs -r sed -i "s#https://YOUR-DOMAIN.com#$URL#g"
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Build resource catalog
+        run: node scripts/build-catalog.mjs
       - name: Remove non-site files
         run: rm -rf node_modules scripts package*.json tailwind.config.js .github
       - uses: actions/configure-pages@v5
