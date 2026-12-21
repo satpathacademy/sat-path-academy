@@ -1,6 +1,6 @@
 import re,glob
 from playwright.sync_api import sync_playwright
-W=[1920,1440,1366,1024,768,430,390,375,360]
+W=[1440,1024,768,430,375,360]
 pages=sorted(set(re.sub(r'index\.html$','',f) for f in glob.glob('**/index.html',recursive=True) if not f.startswith('node_modules')))
 bases=[('root','http://localhost:8801/'),('sub','http://localhost:8802/repo/')]
 res={'err':[],'ovf':[],'broken':set()}

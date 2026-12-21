@@ -5,3 +5,10 @@
 - Added 404.html, .nojekyll, .gitignore, favicon, GitHub Actions deploy workflow that sets the real site URL.
 - Removed .htaccess and .env.example (not applicable to GitHub Pages / no backend secrets).
 - Added focus-visible and reduced-motion styles.
+- Booking forms (Tutoring, One-to-One, Group) now validate and redirect directly to WhatsApp with the details; removed the fake on-page 'request received' confirmation.
+- Fixed One-to-One and Group forms sending empty WhatsApp messages.
+- Search forms and newsletter no longer hijack to WhatsApp; newsletter shows an honest not-live message until newsletterUrl is configured.
+- Store hero search now filters the catalog; practice search now filters topic cards.
+- Founder photo added on About and Tutoring pages (replaced placeholders).
+- Fixed mobile menu double-toggle on pages with built-in handler.
+- Added auto-catalog: PDFs placed in resources/free/<category>/ and product files in resources/paid/ are picked up on every deploy and shown on the Digital Store and Practice pages (see resources/README.md).
