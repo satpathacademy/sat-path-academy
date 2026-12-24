@@ -45,3 +45,21 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hasAttri
 var cards=[].slice.call(document.querySelectorAll('main article')),msg=document.createElement('p');msg.setAttribute('role','status');msg.hidden=true;msg.className='font-body text-body-md text-charcoal-muted mt-md';msg.textContent='No matching topics or resources. Try another keyword, e.g. algebra, linear or geometry.';ps.appendChild(msg);
 function run(){var q=pi.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=!q||c.textContent.toLowerCase().indexOf(q)>-1;c.style.display=ok?'':'none';if(ok)n++});msg.hidden=!(q&&!n)}
 pi.addEventListener('input',run);ps.addEventListener('submit',function(e){e.preventDefault();run();var t=cards.filter(function(c){return c.style.display!=='none'})[0];if(t)t.scrollIntoView({behavior:'smooth',block:'center'})})})();
+
+/* Google Analytics 4: loads only if analyticsId is set in config.js AND the visitor clicks Accept */
+(function(){var id=(window.SAT_PATH_CONFIG||{}).analyticsId;if(!id||!/^G-[A-Z0-9]{4,}$/.test(id))return;
+var base=(document.currentScript&&document.currentScript.src||'').replace(/assets\/js\/site\.js.*$/,''),KEY='satpath-consent',st=null;
+try{st=localStorage.getItem(KEY)}catch(e){}
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+function load(){if(document.getElementById('ga-loader'))return;var s=document.createElement('script');s.id='ga-loader';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);gtag('js',new Date());gtag('config',id)}
+function grant(){gtag('consent','update',{analytics_storage:'granted'});load()}
+function save(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+if(st==='granted'){grant();return}if(st==='denied')return;
+var b=document.createElement('div');b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookie notice');
+b.style.cssText='position:fixed;left:16px;right:16px;bottom:84px;max-width:460px;background:#11223A;color:#F7F6F2;padding:16px;border-radius:8px;z-index:70;font:400 14px/1.5 DM Sans,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3)';
+b.innerHTML='<p style="margin:0 0 12px">We use Google Analytics cookies to understand how visitors use this site. They are switched on only if you accept. <a href="'+base+'privacy-policy/" style="color:#C69F59;text-decoration:underline">Privacy Policy</a></p>';
+var w=document.createElement('div');w.style.cssText='display:flex;gap:8px';
+function btn(t,bg,c,fn){var x=document.createElement('button');x.type='button';x.textContent=t;x.style.cssText='border:1px solid #C69F59;border-radius:999px;padding:8px 18px;font:600 14px DM Sans,sans-serif;cursor:pointer;background:'+bg+';color:'+c;x.addEventListener('click',function(){fn();b.remove()});return x}
+w.appendChild(btn('Accept','#C69F59','#11223A',function(){save('granted');grant()}));w.appendChild(btn('Decline','transparent','#F7F6F2',function(){save('denied')}));
+b.appendChild(w);document.body.appendChild(b)})();
