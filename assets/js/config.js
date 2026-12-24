@@ -4,7 +4,7 @@ window.SAT_PATH_CONFIG={
   domain:'',                       // e.g. 'https://www.yourdomain.com' (also set in CNAME + deploy workflow)
   whatsapp:'918107563723',         // international format, digits only
   email:'satpathacademy@gmail.com',
-  analyticsId:'',                  // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'. Empty = analytics off
+  analyticsId:'G-EZ429C9D1D',                  // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'. Empty = analytics off
   bookingUrl:'',                   // optional external booking link (Calendly etc). Empty = WhatsApp booking
   newsletterUrl:'',                // optional external form/newsletter URL. Empty = feature disabled
   social:{instagram:'',youtube:'',linkedin:'',facebook:''},
