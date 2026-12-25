@@ -6,6 +6,7 @@ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null
 function draw(){var term=(q&&q.value||'').trim().toLowerCase(),c=sel?sel.value:'all',n=0;grid.textContent='';
  posts.forEach(function(p){if((c!=='all'&&p.category!==c)||(term&&(p.title+' '+p.description+' '+p.category).toLowerCase().indexOf(term)<0))return;n++;
   var a=el('article','bg-pure-white rounded-lg border border-light-outline-variant p-lg flex flex-col gap-sm h-full');
+  if(p.image){var im=el('img','w-full h-auto rounded-md');im.src=base+p.image;im.alt=p.imagealt||p.title;im.width=1200;im.height=630;im.loading='lazy';a.appendChild(im)}
   a.appendChild(el('p','font-label text-label-sm text-charcoal-muted uppercase tracking-wider',p.category+' · '+p.readMinutes+' min read'));
   var h=el('h3','font-headline text-title-md text-deep-navy'),l=el('a','hover:underline',p.title);l.href=base+p.url;h.appendChild(l);a.appendChild(h);
   a.appendChild(el('p','font-body text-body-md text-charcoal-muted',p.description));
